@@ -62,7 +62,7 @@ requestAnimationFrame(game_loop);
 
 
 /**
- * call the setup() method on all modules that require it, then initiate the game loop
+ * call the setup() method on all modules that require it
  */
 function setup() {
 	// physics & render must come first (in either order)
